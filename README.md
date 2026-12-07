@@ -30,7 +30,7 @@ No servers, no downloads, no external assets, and no internet connection require
 
 ### Option 1: One-Click Play
 Play the hosted version directly in your browser:
-👉 **[Play Sky Flap on GitHub Pages](https://yuviegusain.github.io/sky-flap/)**
+👉 **[Play Sky Flap on GitHub Pages](https://github.com/yuviegusain/sky-flap)**
 
 ### Option 2: Run It Directly From Your Address Bar
 Because the whole game is just a data URI, you can run it offline in any browser without cloning a single file:
